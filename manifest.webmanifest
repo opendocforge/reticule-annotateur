@@ -1,0 +1,20 @@
+{
+  "name": "Réticule — Annotateur Dermoscopie",
+  "short_name": "Réticule",
+  "description": "Relecture et correction mobile des pré-annotations dermoscopiques (7 points d'Argenziano & ABCD de Stolz) sur images publiques ISIC CC-0.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0c1015",
+  "theme_color": "#0c1015",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

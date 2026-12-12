@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Annotateur dermoscopique mobile pré-annoté (7 points d'Argenziano & ABCD de Stolz) sur images publiques ISIC CC-0 pour relecture médicale rapide.">
+  <meta name="theme-color" content="#0c1015">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Réticule">
+  <title>Réticule — Annotateur dermoscopie pré-annoté</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <img class="brand-icon" src="icon.svg" alt="" width="26" height="26">
+        <h1 class="brand-title">Réticule</h1>
+        <button id="btn-case-picker" class="case-pill" type="button" aria-label="Choisir une image">
+          <span id="case-counter">– / –</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-blind-mode" class="mode-btn" type="button" title="Basculer entre mode pré-annoté et mode aveugle d'abord">
+          <span id="mode-label">Pré-annoté</span>
+        </button>
+        <button id="btn-menu" class="icon-btn" type="button" aria-label="Menu, statistiques et export">
+          Export ☰
+        </button>
+      </div>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left / Top: Dermoscopy photo viewer -->
+    <section class="viewer-col" aria-label="Visionneuse dermoscopique">
+      <div class="viewer-frame" id="viewer-frame">
+        <div class="placing-banner hidden" id="placing-banner">
+          <span id="placing-label">Touchez la lésion pour placer le repère</span>
+          <button type="button" id="btn-cancel-place">Annuler</button>
+        </div>
+        <div class="stage-transform" id="stage-transform">
+          <img id="lesion-img" alt="Image dermoscopique en cours d'annotation" draggable="false">
+          <div class="pins-layer" id="pins-layer" aria-hidden="true"></div>
+        </div>
+        <div class="viewer-hud">
+          <button type="button" class="hud-chip active" id="btn-toggle-pins" title="Afficher ou masquer les repères numérotés (touche P)">
+            Repères
+          </button>
+          <button type="button" class="hud-chip" id="btn-zoom" title="Changer le zoom">
+            1×
+          </button>
+        </div>
+      </div>
+
+      <div class="meta-strip">
+        <div>
+          <span class="meta-id" id="meta-id">Chargement…</span>
+          <span id="meta-clinical"></span>
+        </div>
+        <span class="status-badge pending" id="case-status">À relire</span>
+      </div>
+    </section>
+
+    <!-- Right / Bottom: Semiological correction controls -->
+    <section class="controls-col" aria-label="Critères dermoscopiques">
+      <!-- AI Pre-annotation summary + deterministic scores -->
+      <div class="ai-card" id="ai-card">
+        <div id="ai-visible">
+          <div class="ai-header">
+            <span class="ai-tag"><span class="ai-dot"></span><span id="ai-model-label">Pré-annotation Gemini Pro</span></span>
+            <span class="conf-tag" id="ai-conf">Confiance : –</span>
+          </div>
+          <p class="rationale-text" id="ai-rationale">Chargement de la pré-annotation…</p>
+        </div>
+        <div id="ai-hidden" class="blind-banner hidden">
+          <p><strong>Mode aveugle actif :</strong> cotez d'abord votre propre lecture avant de consulter la proposition IA.</p>
+          <button type="button" class="btn-reveal" id="btn-reveal-ai">Révéler la pré-annotation IA</button>
+        </div>
+        <div class="score-strip" aria-label="Scores calculés en direct">
+          <div class="score-box">
+            <span class="score-lbl">7 pts Argenziano</span>
+            <span class="score-val" id="score-7pt">0 / 10</span>
+          </div>
+          <div class="score-box">
+            <span class="score-lbl">3 pts Soyer</span>
+            <span class="score-val" id="score-3pt">0 / 3</span>
+          </div>
+          <div class="score-box">
+            <span class="score-lbl">TDS (ABCD)</span>
+            <span class="score-val" id="score-tds">0,0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7-point Argenziano checklist -->
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">7 critères d'Argenziano</h2>
+          <span class="card-sub">Touchez pour corriger · 📍 repère</span>
+        </div>
+        <div class="crit-list" id="crit-list"></div>
+      </div>
+
+      <!-- 6 Stolz Colors -->
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">Couleurs de Stolz (C)</h2>
+          <span class="card-sub" id="colors-count">0 couleur</span>
+        </div>
+        <div class="color-grid" id="color-grid"></div>
+      </div>
+
+      <!-- Asymmetry A & Abrupt Border B -->
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">Asymétrie (A) &amp; Bords nets (B)</h2>
+          <span class="card-sub" id="ab-summary">A = 0 · B = 0/8</span>
+        </div>
+        <div class="seg-group" id="asym-group" role="group" aria-label="Axes d'asymétrie">
+          <button type="button" class="seg-btn" data-a="0">0 axe</button>
+          <button type="button" class="seg-btn" data-a="1">1 axe</button>
+          <button type="button" class="seg-btn" data-a="2">2 axes</button>
+        </div>
+        <div style="margin-top: 10px;">
+          <div class="card-sub" style="margin-bottom: 4px;">Arrêt brutal de la bordure (octants de 0 à 8) :</div>
+          <div class="border-grid" id="border-grid" role="group" aria-label="Segments de bordure abrupte"></div>
+        </div>
+      </div>
+
+      <!-- Differential structures D -->
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">Structures différentielles (D)</h2>
+          <span class="card-sub" id="struct-count">0 / 5</span>
+        </div>
+        <div class="chip-wrap" id="struct-list"></div>
+        <div style="margin-top: 10px;">
+          <label for="note-input" class="sr-only">Note clinique facultative</label>
+          <input id="note-input" class="note-input" type="text" placeholder="Note rapide / doute / artefact (facultatif)…" autocomplete="off">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fixed Thumb-Friendly Bottom Action Bar -->
+  <nav class="bottom-bar" aria-label="Validation et navigation">
+    <div class="bottom-inner">
+      <button type="button" class="btn-nav" id="btn-prev" aria-label="Image précédente">‹</button>
+      <button type="button" class="btn-nav" id="btn-skip" title="Passer à la prochaine image non validée">Passer</button>
+      <button type="button" class="btn-primary" id="btn-save-next">
+        <span id="save-label">Tout confirmer &amp; suivante ✓</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Case Picker Modal -->
+  <div class="overlay" id="modal-cases" role="dialog" aria-modal="true" aria-labelledby="cases-title">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 id="cases-title">Choisir un cas</h2>
+        <button type="button" class="close-btn" data-close="modal-cases" aria-label="Fermer">✕</button>
+      </div>
+      <div class="card-sub">Vert = confirmé · Bleu = corrigé vs IA · Gris = à relire</div>
+      <div class="case-grid" id="case-grid"></div>
+    </div>
+  </div>
+
+  <!-- Menu, Stats, Export & Kappa Modal -->
+  <div class="overlay" id="modal-menu" role="dialog" aria-modal="true" aria-labelledby="menu-title">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2 id="menu-title">Suivi, exports &amp; réglages</h2>
+        <button type="button" class="close-btn" data-close="modal-menu" aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-num" id="kpi-done">0 / 30</div>
+          <div class="kpi-lbl">Cas validés</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-num" id="kpi-mod">–</div>
+          <div class="kpi-lbl">Corrigés vs IA</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-num" id="kpi-time">–</div>
+          <div class="kpi-lbl">Temps médian</div>
+        </div>
+      </div>
+
+      <div>
+        <label for="annotator-input" class="card-sub" style="display:block;margin-bottom:5px;">Identifiant annotateur (enregistré dans le JSONL) :</label>
+        <input id="annotator-input" class="note-input" type="text" value="medecin_generaliste" autocomplete="off">
+      </div>
+
+      <div class="sheet-actions">
+        <button type="button" class="action-btn primary" id="btn-export-jsonl">
+          <span>Exporter mes validations (.jsonl)</span>
+          <span>↗</span>
+        </button>
+        <button type="button" class="action-btn" id="btn-import-jsonl">
+          <span>Importer un .jsonl (reprendre sur un autre appareil)</span>
+          <span>↓</span>
+        </button>
+        <button type="button" class="action-btn" id="btn-import-lot">
+          <span>Charger un autre lot pré-annoté (.json)</span>
+          <span>+</span>
+        </button>
+        <button type="button" class="action-btn" id="btn-toggle-theme">
+          <span>Thème d'affichage (Sombre / Clair)</span>
+          <span id="theme-label">Sombre</span>
+        </button>
+      </div>
+
+      <!-- Built-in Cohen's Kappa audit (GP vs raw AI or GP vs 2nd reviewer) -->
+      <div class="card" style="padding: 12px;">
+        <div class="card-head" style="margin-bottom: 6px;">
+          <h3 class="card-title">Accord inter-observateur (Kappa de Cohen)</h3>
+        </div>
+        <div class="card-sub" style="margin-bottom: 8px;">
+          Compare vos validations à la pré-annotation IA, ou importez un 2ᵉ fichier .jsonl (ex. relecture dermatologue).
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <button type="button" class="mode-btn" id="btn-kappa-ai">Moi vs IA</button>
+          <button type="button" class="mode-btn" id="btn-kappa-file">Moi vs 2ᵉ .jsonl…</button>
+        </div>
+        <div id="kappa-result" class="card-sub"></div>
+      </div>
+
+      <div class="card-sub">
+        Zéro donnée patient · Images publiques ISIC (CC-0 / CC-BY) · Sauvegarde automatique locale sur cet appareil (fonctionne hors ligne).
+      </div>
+
+      <button type="button" class="action-btn danger" id="btn-reset">
+        <span>Effacer ma progression locale</span>
+        <span>↺</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Hidden File Inputs -->
+  <input type="file" id="file-import-jsonl" accept=".jsonl,.txt,application/json" class="hidden">
+  <input type="file" id="file-import-lot" accept=".json,application/json" class="hidden">
+  <input type="file" id="file-kappa-b" accept=".jsonl,.txt,application/json" class="hidden">
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

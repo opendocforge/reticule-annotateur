@@ -1,0 +1,1389 @@
+{
+  "schema": "reticule-preannotation-v1",
+  "batch_id": "pilot-30-isic-cc0",
+  "title": "Lot pilote 30 lésions ISIC (CC-0, aveugle)",
+  "model": "Gemini Pro (inspection visuelle individuelle)",
+  "generated_at": "2026-12-12T13:10:40.459664+00:00",
+  "count": 30,
+  "items": [
+    {
+      "isic_id": "ISIC_0011645",
+      "image_url": "images/ISIC_0011645.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0011645.jpg",
+      "age": 85,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 2,
+        "points": {
+          "blue_white_veil": [
+            0.61,
+            0.56
+          ],
+          "irregular_dots_globules": [
+            0.4,
+            0.45
+          ],
+          "irregular_blotches": [
+            0.48,
+            0.66
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion asymétrique composée de trois foyers pigmentés brun clair à brun foncé sans réseau pigmentaire visible. Le foyer droit présente un voile bleu-gris/bleu-noir confluent avec des points et globules irréguliers et des plages sombres excentrées."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000288",
+      "image_url": "images/ISIC_0000288.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000288.jpg",
+      "age": 70,
+      "sex": "F",
+      "site": "Membre supérieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": true,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": true
+        },
+        "colors": [
+          "red",
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_pigment_network": [
+            0.54,
+            0.22
+          ],
+          "irregular_dots_globules": [
+            0.47,
+            0.46
+          ],
+          "irregular_blotches": [
+            0.39,
+            0.6
+          ],
+          "regression_structures": [
+            0.59,
+            0.37
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Grande lésion très asymétrique présentant un réseau pigmentaire irrégulier à mailles et traits épaissis, des points et globules sombres hétérogènes et une plage hyperpigmentée excentrée brun foncé. On observe également une zone centrale rosée-grisâtre avec poivrage bleu-gris évocatrice de régression."
+      }
+    },
+    {
+      "isic_id": "ISIC_0001146",
+      "image_url": "images/ISIC_0001146.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001146.jpg",
+      "age": 50,
+      "sex": "H",
+      "site": "Membre supérieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 1,
+        "abrupt_border_segments": 0,
+        "points": {
+          "irregular_dots_globules": [
+            0.45,
+            0.43
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion présentant un réseau pigmentaire périphérique fin et régulier brun clair en partie inférieure et droite, s'estompant progressivement. Le centre et le pôle supérieur sont plus pâles et contiennent des points et petits globules brun foncé de taille et de répartition irrégulières."
+      }
+    },
+    {
+      "isic_id": "ISIC_0015047",
+      "image_url": "images/ISIC_0015047.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0015047.jpg",
+      "age": "",
+      "sex": "",
+      "site": "Membre inférieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "white",
+          "red",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 7,
+        "points": {
+          "blue_white_veil": [
+            0.51,
+            0.53
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion bien limitée constituée de multiples lacunes rouge-bordeaux associées à deux volumineuses lacunes sombres excentrées noires, sans réseau pigmentaire ni stries. Le centre présente un voile bleu-blanc laiteux recouvrant les structures sous-jacentes."
+      }
+    },
+    {
+      "isic_id": "ISIC_0012088",
+      "image_url": "images/ISIC_0012088.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0012088.jpg",
+      "age": 80,
+      "sex": "H",
+      "site": "",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": true,
+          "regression_structures": true
+        },
+        "colors": [
+          "white",
+          "red",
+          "light_brown",
+          "dark_brown",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 3,
+        "points": {
+          "atypical_vascular_pattern": [
+            0.48,
+            0.55
+          ],
+          "irregular_blotches": [
+            0.44,
+            0.32
+          ],
+          "regression_structures": [
+            0.36,
+            0.34
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Plage érythémateuse étendue asymétrique centrée par une masse ou croûte hémorragique noirâtre et brun foncé sans structure, accompagnée d'un second foyer sombre isolé à droite. On observe des zones blanchâtres cicatricielles en périphérie du noyau sombre et un fond rouge laiteux avec fines ponctuations vasculaires atypiques."
+      }
+    },
+    {
+      "isic_id": "ISIC_0009896",
+      "image_url": "images/ISIC_0009896.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0009896.jpg",
+      "age": 30,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "red",
+          "light_brown",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas",
+          "dots"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "irregular_blotches": [
+            0.43,
+            0.41
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion ovalaire brun clair présentant un réseau pigmentaire fin et régulier en bordure inférieure et droite et une plage centrale homogène sans structure. Elle comporte toutefois un foyer hyperpigmenté brun foncé excentré vers le haut et la gauche avec quelques fins points sombres, prolongé par une traînée claire et rosée."
+      }
+    },
+    {
+      "isic_id": "ISIC_0009951",
+      "image_url": "images/ISIC_0009951.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0009951.jpg",
+      "age": 55,
+      "sex": "H",
+      "site": "Membre inférieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "red",
+          "light_brown"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_vascular_pattern": [
+            0.48,
+            0.64
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion asymétrique associant deux lobules supéro-gauches brun clair sans structure à une plage centrale et inférieure rose-rouge contenant de nombreux vaisseaux irréguliers linéaires et ponctués. Absence de réseau pigmentaire atypique, de voile bleu-blanc ou de globules irréguliers."
+      }
+    },
+    {
+      "isic_id": "ISIC_0009961",
+      "image_url": "images/ISIC_0009961.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0009961.jpg",
+      "age": 65,
+      "sex": "F",
+      "site": "Membre inférieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "white",
+          "red",
+          "light_brown"
+        ],
+        "differential_structures": [
+          "globules",
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 1,
+        "abrupt_border_segments": 0,
+        "points": {},
+        "confidence": "high",
+        "rationale_fr": "Lésion ovalaire bien limitée d'aspect papillomateux formée de lobules et globules rose-chair séparés par des septa blanchâtres, avec une discrète pigmentation brun clair dans les sillons à gauche et quelques bouchons kératosiques brun-jaunâtre. La vascularisation est constituée de petits vaisseaux en virgule, en boucle et ponctués répartis régulièrement dans les lobules, sans critère péjoratif."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000141",
+      "image_url": "images/ISIC_0000141.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000141.jpg",
+      "age": "",
+      "sex": "",
+      "site": "",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": true,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_pigment_network": [
+            0.6,
+            0.48
+          ],
+          "blue_white_veil": [
+            0.49,
+            0.53
+          ],
+          "irregular_dots_globules": [
+            0.36,
+            0.38
+          ],
+          "irregular_blotches": [
+            0.57,
+            0.55
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion pigmentée très asymétrique présentant au centre un voile bleu-blanc confluent entouré de plages sans structure brun foncé à noires et d'un réseau pigmentaire épaissi et irrégulier. On observe également un amas asymétrique de points et globules brun foncé à noirs en périphérie supéro-gauche ainsi qu'une extension brun clair sans structure en bas à droite."
+      }
+    },
+    {
+      "isic_id": "ISIC_0012424",
+      "image_url": "images/ISIC_0012424.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0012424.jpg",
+      "age": 65,
+      "sex": "H",
+      "site": "",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": true
+        },
+        "colors": [
+          "white",
+          "red",
+          "light_brown"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "pigment_network"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_vascular_pattern": [
+            0.47,
+            0.73
+          ],
+          "regression_structures": [
+            0.42,
+            0.66
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Grande lésion délimitée au marqueur chirurgical comportant en son centre une zone cicatricielle blanche et rosée avec des vaisseaux polymorphes (ponctués et linéaires irréguliers) et de discrètes squames en surface. La périphérie montre des plages brun clair sans structure et un fin réseau pigmentaire régulier en marge gauche."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000013",
+      "image_url": "images/ISIC_0000013.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000013.jpg",
+      "age": 30,
+      "sex": "F",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": true,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "branched_streaks",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 2,
+        "points": {
+          "blue_white_veil": [
+            0.35,
+            0.44
+          ],
+          "irregular_streaks": [
+            0.71,
+            0.56
+          ],
+          "irregular_dots_globules": [
+            0.39,
+            0.28
+          ],
+          "irregular_blotches": [
+            0.55,
+            0.58
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion fortement pigmentée et asymétrique associant une vaste plage noire sans structure excentrée à droite et un voile bleu-blanc confluent dans le secteur supéro-gauche. La périphérie présente une distribution irrégulière et asymétrique de stries radiaires, de pseudopodes ainsi que de points et globules noirs de taille variable."
+      }
+    },
+    {
+      "isic_id": "ISIC_0011920",
+      "image_url": "images/ISIC_0011920.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0011920.jpg",
+      "age": 60,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": true,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "black"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 2,
+        "points": {
+          "atypical_pigment_network": [
+            0.61,
+            0.65
+          ],
+          "irregular_blotches": [
+            0.48,
+            0.69
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion fortement asymétrique composée d'une plage brun clair réticulée et diffuse à gauche et d'un foyer excentré très sombre en bas à droite. Ce foyer comporte une large plage noire sans structure prolongée à droite par un réseau pigmentaire atypique à mailles épaisses, irrégulières et interrompues."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000151",
+      "image_url": "images/ISIC_0000151.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000151.jpg",
+      "age": "",
+      "sex": "",
+      "site": "",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "black"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 4,
+        "points": {
+          "irregular_dots_globules": [
+            0.53,
+            0.31
+          ],
+          "irregular_blotches": [
+            0.54,
+            0.42
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion pigmentée fortement asymétrique associant un réseau fin et régulier brun clair en bas à gauche à une large plage hyperpigmentée excentrée brun foncé à noire au pôle supérieur droit. Des points et globules irréguliers de taille variable bordent de façon asymétrique la périphérie supérieure et droite de cette plage."
+      }
+    },
+    {
+      "isic_id": "ISIC_0015320",
+      "image_url": "images/ISIC_0015320.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0015320.jpg",
+      "age": 15,
+      "sex": "F",
+      "site": "Membre supérieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "red",
+          "white"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 1,
+        "abrupt_border_segments": 0,
+        "points": {},
+        "confidence": "high",
+        "rationale_fr": "Lésion bien circonscrite formée de multiples lacunes rouges homogènes séparées par des septa fibreux blanchâtres. Absence de réseau pigmentaire, de voile bleu-blanc ou de vaisseaux polymorphes atypiques."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000076",
+      "image_url": "images/ISIC_0000076.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000076.jpg",
+      "age": 55,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "white",
+          "red",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_vascular_pattern": [
+            0.51,
+            0.46
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion rosée et blanchâtre asymétrique présentant des lobules exophytiques hyperkératosiques, deux zones d'ulcération couvertes de croûtes hémorragiques brun foncé et des vaisseaux polymorphes (glomérulaires, ponctués et linéaires irréguliers) nets au centre-droit. Aucun critère pigmentaire n'est observé."
+      }
+    },
+    {
+      "isic_id": "ISIC_0013091",
+      "image_url": "images/ISIC_0013091.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0013091.jpg",
+      "age": 80,
+      "sex": "H",
+      "site": "Head and neck",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "red",
+          "white",
+          "light_brown"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {},
+        "confidence": "moderate",
+        "rationale_fr": "Plaque érythémateuse mal limitée montrant des zones sans structure rosées et blanchâtres ainsi que de fines télangiectasies polygonales et ramifiées diffuses sur peau héliodermique, avec résidus d'encre violette de marquage dans les plis cutanés. Absence de réseau pigmentaire ou de vascularisation polymorphe suspecte nette."
+      }
+    },
+    {
+      "isic_id": "ISIC_0009987",
+      "image_url": "images/ISIC_0009987.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0009987.jpg",
+      "age": 25,
+      "sex": "F",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "red",
+          "blue_gray"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 1,
+        "abrupt_border_segments": 0,
+        "points": {
+          "irregular_blotches": [
+            0.44,
+            0.62
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion pigmentée composée d'un réseau périphérique fin, régulier et progressivement estompé brun clair entourant un nodule central rosâtre légèrement bleuté en périphérie. Une plage sans structure brun foncé excentrée est visible sur le bord inféro-gauche de la zone centrale."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000295",
+      "image_url": "images/ISIC_0000295.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000295.jpg",
+      "age": 85,
+      "sex": "F",
+      "site": "Membre supérieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": true,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": true,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "white",
+          "black"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas",
+          "branched_streaks",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 3,
+        "points": {
+          "atypical_pigment_network": [
+            0.49,
+            0.14
+          ],
+          "blue_white_veil": [
+            0.63,
+            0.58
+          ],
+          "irregular_streaks": [
+            0.47,
+            0.92
+          ],
+          "irregular_dots_globules": [
+            0.52,
+            0.64
+          ],
+          "irregular_blotches": [
+            0.43,
+            0.45
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion pigmentée fortement atypique présentant un large voile bleu-blanc central confluent, des plages hyperpigmentées irrégulières brun foncé à noires et un réseau pigmentaire élargi et irrégulier en périphérie. On observe également des stries radiaires au pôle inférieur ainsi que des points et globules irréguliers adjacents au voile bleu-blanc."
+      }
+    },
+    {
+      "isic_id": "ISIC_0011959",
+      "image_url": "images/ISIC_0011959.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0011959.jpg",
+      "age": 65,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": true,
+          "regression_structures": true
+        },
+        "colors": [
+          "white",
+          "red",
+          "dark_brown",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 3,
+        "points": {
+          "irregular_blotches": [
+            0.59,
+            0.49
+          ],
+          "regression_structures": [
+            0.48,
+            0.46
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion nodulaire bien circonscrite à fond rouge-brun sans structure, présentant une plage hyperpigmentée excentrée brun foncé à noire en partie droite. Des plages blanchâtres irrégulières d'aspect cicatriciel sont visibles au centre-gauche."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000175",
+      "image_url": "images/ISIC_0000175.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000175.jpg",
+      "age": 35,
+      "sex": "F",
+      "site": "Membre supérieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": true,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "blue_gray"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "branched_streaks",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 2,
+        "points": {
+          "irregular_streaks": [
+            0.62,
+            0.43
+          ],
+          "irregular_dots_globules": [
+            0.44,
+            0.18
+          ],
+          "irregular_blotches": [
+            0.54,
+            0.49
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion pigmentée très asymétrique associant une plage hyperpigmentée brun foncé excentrée, de discrètes zones gris-bleu et des stries radiaires irrégulières s'arrêtant net sur le bord droit. Des amas asymétriques de points et globules brun clair sont présents en périphérie supérieure, supéro-gauche et inférieure."
+      }
+    },
+    {
+      "isic_id": "ISIC_0012870",
+      "image_url": "images/ISIC_0012870.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0012870.jpg",
+      "age": 75,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "white",
+          "red",
+          "light_brown"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_vascular_pattern": [
+            0.48,
+            0.57
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Plaque érythémateuse mal limitée, quasi achrome, montrant au centre des vaisseaux polymorphes (ponctués et linéaires irréguliers) entrecoupés de fines lignes blanches. Une micro-érosion croûteuse orangée-brune est visible au pôle supérieur et de rares traces pigmentées brun clair subsistent en périphérie."
+      }
+    },
+    {
+      "isic_id": "ISIC_0010404",
+      "image_url": "images/ISIC_0010404.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0010404.jpg",
+      "age": 70,
+      "sex": "F",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "pigment_network"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {},
+        "confidence": "high",
+        "rationale_fr": "Macule pigmentée asymétrique présentant un réseau pigmentaire brun clair à brun foncé aux mailles fines et délicates, un peu plus dense au pôle supérieur et plus pâle au centre. Les bords s'estompent progressivement partout sans stries, globules ni voile bleu-blanc."
+      }
+    },
+    {
+      "isic_id": "ISIC_0011666",
+      "image_url": "images/ISIC_0011666.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0011666.jpg",
+      "age": 60,
+      "sex": "H",
+      "site": "Membre supérieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "white",
+          "red",
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 5,
+        "points": {
+          "blue_white_veil": [
+            0.57,
+            0.52
+          ],
+          "atypical_vascular_pattern": [
+            0.66,
+            0.34
+          ],
+          "irregular_dots_globules": [
+            0.73,
+            0.42
+          ],
+          "irregular_blotches": [
+            0.46,
+            0.53
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion nodulaire polychrome fortement asymétrique associant un voile bleu-blanc confluent centro-inférieur, une plage sombre brun-noir à gauche et des zones rouge laiteux avec vaisseaux ponctués et linéaires irréguliers. Plusieurs points et globules irréguliers bruns à noirs sont dispersés de façon hétérogène dans la lésion."
+      }
+    },
+    {
+      "isic_id": "ISIC_0009953",
+      "image_url": "images/ISIC_0009953.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0009953.jpg",
+      "age": 60,
+      "sex": "H",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {},
+        "confidence": "moderate",
+        "rationale_fr": "Lésion brunâtre en zone pileuse montrant un réseau pigmentaire régulier à larges mailles uniformes sur les deux tiers supéro-droits et une plage homogène sans structure brun clair en bas à gauche. Les bordures s'estompent graduellement sans critère péjoratif majeur."
+      }
+    },
+    {
+      "isic_id": "ISIC_0011829",
+      "image_url": "images/ISIC_0011829.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0011829.jpg",
+      "age": 85,
+      "sex": "",
+      "site": "",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 1,
+        "points": {
+          "blue_white_veil": [
+            0.45,
+            0.47
+          ],
+          "irregular_dots_globules": [
+            0.48,
+            0.34
+          ],
+          "irregular_blotches": [
+            0.58,
+            0.48
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion asymétrique sans réseau pigmentaire, présentant un voile gris-bleu central diffus associé à de fins points gris-bleu, des globules brun-noir hétérogènes et des plages sombres excentrées. La bordure reste majoritairement progressive en périphérie."
+      }
+    },
+    {
+      "isic_id": "ISIC_0000284",
+      "image_url": "images/ISIC_0000284.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000284.jpg",
+      "age": 80,
+      "sex": "H",
+      "site": "Head and neck",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": true,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": true,
+          "regression_structures": true
+        },
+        "colors": [
+          "white",
+          "red",
+          "light_brown",
+          "dark_brown",
+          "blue_gray",
+          "black"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 4,
+        "points": {
+          "blue_white_veil": [
+            0.38,
+            0.58
+          ],
+          "atypical_vascular_pattern": [
+            0.68,
+            0.61
+          ],
+          "irregular_dots_globules": [
+            0.53,
+            0.4
+          ],
+          "irregular_blotches": [
+            0.49,
+            0.49
+          ],
+          "regression_structures": [
+            0.62,
+            0.72
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion fortement asymétrique dominée par un large voile bleu-blanc confluent et d'importantes zones de régression cicatricielle blanche avec poivrage gris-bleu. On observe également un nodule central sombre, des points et globules irréguliers ainsi qu'un patron vasculaire atypique rougeâtre dans la zone de régression."
+      }
+    },
+    {
+      "isic_id": "ISIC_1244418",
+      "image_url": "images/ISIC_1244418.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1244418.jpg",
+      "age": 70,
+      "sex": "F",
+      "site": "Membre inférieur",
+      "license": "CC-0",
+      "attribution": "Memorial Sloan Kettering Cancer Center",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "white"
+        ],
+        "differential_structures": [
+          "pigment_network",
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 0,
+        "abrupt_border_segments": 0,
+        "points": {},
+        "confidence": "moderate",
+        "rationale_fr": "Petite lésion symétrique visible au sein d'une bulle de liquide d'immersion, caractérisée par un réseau pigmentaire fin et régulier brun clair en périphérie entourant une zone centrale pâle homogène. Aucun critère péjoratif n'est retrouvé (repère de stylo visible en bas à droite hors lésion)."
+      }
+    },
+    {
+      "isic_id": "ISIC_0013029",
+      "image_url": "images/ISIC_0013029.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0013029.jpg",
+      "age": 85,
+      "sex": "H",
+      "site": "Head and neck",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": true,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "red"
+        ],
+        "differential_structures": [
+          "structureless_areas"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 0,
+        "points": {
+          "atypical_vascular_pattern": [
+            0.52,
+            0.41
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion non pigmentée érythémateuse mal limitée délimitée en périphérie par un marquage chirurgical violet (artéfact de marquage à ne pas confondre avec du pigment). La zone centrale rosée sans structure montre de fins vaisseaux ponctués groupés et de petits foyers rougeâtres hémorragiques ou érosifs asymétriques."
+      }
+    },
+    {
+      "isic_id": "ISIC_0009881",
+      "image_url": "images/ISIC_0009881.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0009881.jpg",
+      "age": 55,
+      "sex": "F",
+      "site": "Tronc",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": true,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": false,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "pigment_network"
+        ],
+        "asymmetry_axes": 2,
+        "abrupt_border_segments": 1,
+        "points": {
+          "atypical_pigment_network": [
+            0.39,
+            0.37
+          ]
+        },
+        "confidence": "high",
+        "rationale_fr": "Lésion réticulée à contour et distribution asymétriques présentant un réseau pigmentaire atypique, épaissi et brun foncé par endroits (notamment en haut à gauche et en bas), contrastant avec des mailles plus fines et claires. Aucun voile, globule irrégulier ni structure de régression n'est observé."
+      }
+    },
+    {
+      "isic_id": "ISIC_0001155",
+      "image_url": "images/ISIC_0001155.jpg",
+      "remote_image_url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001155.jpg",
+      "age": 60,
+      "sex": "H",
+      "site": "Membre inférieur",
+      "license": "CC-0",
+      "attribution": "Anonymous",
+      "preannotation": {
+        "model": "google-pro-visual-pilot",
+        "generated_at": "2026-12-12T13:10:40.459664+00:00",
+        "criteria": {
+          "atypical_pigment_network": false,
+          "blue_white_veil": false,
+          "atypical_vascular_pattern": false,
+          "irregular_streaks": false,
+          "irregular_dots_globules": true,
+          "irregular_blotches": false,
+          "regression_structures": false
+        },
+        "colors": [
+          "light_brown",
+          "dark_brown"
+        ],
+        "differential_structures": [
+          "structureless_areas",
+          "dots",
+          "globules"
+        ],
+        "asymmetry_axes": 1,
+        "abrupt_border_segments": 2,
+        "points": {
+          "irregular_dots_globules": [
+            0.6,
+            0.58
+          ]
+        },
+        "confidence": "moderate",
+        "rationale_fr": "Lésion brunâtre centrée par une plage homogène sans structure brun clair entourée d'amas périphériques de globules de taille et de coloration variables (avec un prolongement globulaire en bas à droite et quelques points brunâtres en bordure droite). Aucun réseau atypique, voile ni structure de régression n'est présent."
+      }
+    }
+  ]
+}
