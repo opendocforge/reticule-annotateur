@@ -89,11 +89,17 @@
   }
 
   function loadValidations(batchId) {
-    try {
-      return JSON.parse(localStorage.getItem(storageKeyForBatch(batchId)) || '{}') || {};
-    } catch (_) {
-      return {};
+    const merged = {};
+    const keys = batchId === 'pilot-30-isic-cc0'
+      ? [storageKeyForBatch(batchId)]
+      : [storageKeyForBatch('pilot-30-isic-cc0'), storageKeyForBatch(batchId)];
+    for (const k of keys) {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(k) || '{}');
+        if (parsed && typeof parsed === 'object') Object.assign(merged, parsed);
+      } catch (_) {}
     }
+    return merged;
   }
 
   function persistValidations() {
@@ -758,6 +764,8 @@
       grid.appendChild(tile);
     });
     openModal('modal-cases');
+    const cur = grid.querySelector('.case-tile.current');
+    if (cur) cur.scrollIntoView({ block: 'center', behavior: 'instant' });
   }
 
   function openMenu() {

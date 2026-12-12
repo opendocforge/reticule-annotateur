@@ -16,5 +16,5 @@ Application web mobile hors-ligne dédiée à la **relecture et correction rapid
 ## Données & confidentialité
 
 - **Zéro donnée patient** : ce dépôt ne contient aucune image clinique privée.
-- Le lot pilote embarqué (`data/lot_preannote.json`, 30 lésions stratifiées hors banc d'essai) utilise exclusivement des images publiques de l'**ISIC Archive** sous licence **`CC-0`** (domaine public), présentées **en aveugle** (sans diagnostic histologique).
+- Le lot embarqué (`data/lot_preannote.json`, **300 lésions stratifiées** hors banc d'essai) utilise exclusivement des images publiques de l'**ISIC Archive** sous licence **`CC-0`** (domaine public), présentées **en aveugle** (sans diagnostic histologique) avec repères numérotés discrets (16 px, semi-transparents, insensibles au zoom).
 - Vos validations restent stockées uniquement dans le navigateur de votre smartphone (`localStorage`) jusqu'à ce que vous choisissiez de les exporter en `.jsonl`.
