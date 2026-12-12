@@ -642,7 +642,9 @@
 
   // ── Zoom, Pan & Pin Placement ────────────────────────────────
   function applyTransform() {
-    $('stage-transform').style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.zoom})`;
+    const stage = $('stage-transform');
+    stage.style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.zoom})`;
+    stage.style.setProperty('--inv-zoom', String(1 / state.zoom));
     $('btn-zoom').textContent = `${state.zoom}×`;
   }
 
