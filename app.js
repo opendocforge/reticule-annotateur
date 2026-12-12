@@ -861,8 +861,9 @@
       const k = cohenKappa(va, vb);
       rows += `<tr><td>${c.num}. ${c.label}</td><td>${agree} %</td><td><b>${k.toFixed(2)}</b></td></tr>`;
     });
+    const plural = common.length > 1 ? 's' : '';
     out.innerHTML = `
-      <div style="margin-bottom:6px;"><b>${common.length}</b> images communes (${labelA} vs ${labelB})</div>
+      <div style="margin-bottom:6px;"><b>${common.length}</b> image${plural} commune${plural} (${labelA} vs ${labelB})</div>
       <table class="kappa-table">
         <thead><tr><th>Critère</th><th>Accord</th><th>κ</th></tr></thead>
         <tbody>${rows}</tbody>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'reticule-annotateur-v1';
+const CACHE_NAME = 'reticule-annotateur-v2';
 const APP_SHELL = [
   './',
   './index.html',

@@ -91,8 +91,8 @@ button, input, select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding: 8px 12px;
+  gap: 6px;
+  padding: 8px 10px;
   max-width: 1360px;
   margin: 0 auto;
 }
@@ -100,36 +100,45 @@ button, input, select {
 .brand {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   min-width: 0;
+  flex-shrink: 1;
 }
 
 .brand-icon {
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   flex-shrink: 0;
 }
 
 .brand-title {
   margin: 0;
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 700;
   letter-spacing: -0.02em;
   white-space: nowrap;
 }
 
+@media (max-width: 395px) {
+  .brand-title {
+    display: none;
+  }
+}
+
 .case-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
+  gap: 4px;
+  height: 34px;
+  padding: 0 9px;
   border-radius: 999px;
   background: var(--surface-2);
   border: 1px solid var(--border);
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 12.5px;
+  font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .case-pill:active {
@@ -140,20 +149,23 @@ button, input, select {
   display: flex;
   align-items: center;
   gap: 6px;
+  flex-shrink: 0;
 }
 
 .mode-btn, .icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  height: 36px;
-  padding: 0 10px;
-  border-radius: 10px;
+  gap: 4px;
+  height: 34px;
+  padding: 0 9px;
+  border-radius: 9px;
   border: 1px solid var(--border);
   background: var(--surface-2);
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background 140ms ease, border-color 140ms ease;
 }
@@ -165,7 +177,7 @@ button, input, select {
 }
 
 .icon-btn {
-  padding: 0 11px;
+  padding: 0 10px;
 }
 
 .progress-track {
@@ -463,8 +475,9 @@ button, input, select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 6px;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-bottom: 7px;
 }
 
 .ai-tag {
@@ -474,6 +487,7 @@ button, input, select {
   font-size: 12px;
   font-weight: 700;
   color: var(--amber-ink);
+  min-width: 0;
 }
 
 .ai-dot {
@@ -481,6 +495,7 @@ button, input, select {
   height: 7px;
   border-radius: 50%;
   background: var(--amber);
+  flex-shrink: 0;
 }
 
 .conf-tag {
@@ -489,6 +504,8 @@ button, input, select {
   background: var(--surface-2);
   padding: 2px 8px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .rationale-text {
